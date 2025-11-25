@@ -15,4 +15,4 @@ Apoio para estudo e execução da atividade:
 ## 🐍 Versão recomendada do Python
 
 * **Python 3.13**
-* Biblioteca necessária: `pandas`
+* Biblioteca necessária: `pandas` e `numpy` para o tratamento de nulos
